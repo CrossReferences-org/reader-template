@@ -25,7 +25,7 @@ public static class CorpusLoader
 
     private sealed record RawS21Verse(int Id, int S21Ch, int S21Vs, int S21Sort, string? S21Text);
 
-    private sealed record RawAnchor(int VerseId, int Sort, string? Kjv, string? Bsb, string? Aov, string? S21, int[][]? Refs);
+    private sealed record RawAnchor(int VerseId, int Sort, string? Kjv, string? Bsb, string? Aov, string? S21, bool? WholeVerse, int[][]? Refs);
 
     private static readonly JsonSerializerOptions Options = new()
     {
@@ -76,7 +76,7 @@ public static class CorpusLoader
         foreach (var x in Read<List<RawAnchor>>(directory, "cross_references.json"))
         {
             if (!fragments.ContainsKey(x.VerseId)) { orphans++; continue; }
-            var a = new Anchor(x.VerseId, x.Sort, [Clean(x.Kjv), Clean(x.Bsb), Clean(x.Aov), Clean(x.S21)], x.Refs ?? []);
+            var a = new Anchor(x.VerseId, x.Sort, [Clean(x.Kjv), Clean(x.Bsb), Clean(x.Aov), Clean(x.S21)], x.WholeVerse == true, x.Refs ?? []);
             anchors[a.Key] = a;
         }
         if (orphans > 0) log.LogWarning("{Count} anchors point at verse records that do not exist", orphans);
@@ -142,6 +142,7 @@ public static class CorpusLoader
                 var parts = verse.OrderBy(f => f.Coords[tr].Sort).ThenBy(f => f.Id).ToList();
                 var text = new StringBuilder();
                 var slots = new List<AnchorSlot>();
+                var wholeVerse = new List<Placement>();
                 var verseAnchors = new List<Anchor>();
                 var breaks = new List<LayoutBreak>();
 
@@ -163,7 +164,8 @@ public static class CorpusLoader
                     {
                         foreach (var a in own)
                         {
-                            slots.Add(new AnchorSlot(a, start, text.Length));
+                            if (a.WholeVerse && piece.Length > 0) wholeVerse.Add(new Placement(a, start, text.Length));
+                            else slots.Add(new AnchorSlot(a, start, text.Length));
                             verseAnchors.Add(a);
                         }
                     }
@@ -186,6 +188,13 @@ public static class CorpusLoader
                 if (!dv.HasText) continue;
 
                 var placed = AnchorPlacer.Place(dv.Text, slots, tr, t.Sequential, stats);
+
+                // Whole-verse anchors have no phrase to find. They are added after the phrases,
+                // so that they don't affect where those are placed.
+                placed.AddRange(wholeVerse);
+                stats.Anchors += wholeVerse.Count;
+                stats.Placed += wholeVerse.Count;
+
                 AnchorPlacer.AssignColours(placed, colours);
                 dv.Placements = placed.ToArray();
                 verses.Add(dv);

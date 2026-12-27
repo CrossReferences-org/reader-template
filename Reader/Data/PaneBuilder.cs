@@ -16,7 +16,7 @@ public sealed record CitedEntry(string Label, string Href, string Keys, string P
 public sealed record PreviewModel(string TextHtml, string GoLabel, string Href);
 
 /// <param name="Key">The anchor's key, so a tapped phrase can find its group.</param>
-/// <param name="Heading">The anchor phrase, or the KJV anchor when this translation has none.</param>
+/// <param name="Heading">The anchor phrase, or the KJV anchor when this translation has none; a label for a whole-verse anchor.</param>
 /// <param name="KjvNote">
 /// The KJV anchor, shown beside the heading when several groups in the pane share one heading:
 /// the TSK's alternate spellings (Sichem, Sychar) all land on the same modern word.
@@ -79,6 +79,12 @@ public static class PaneBuilder
                 if (Item(view, r, shown) is { } item) items.Add(item);
             }
             if (items.Count == 0) continue;
+
+            if (a.WholeVerse)
+            {
+                groups.Add(new GroupModel(a.Key, view.T.Ui.EntireVerse, false, null, view.Colour.GetValueOrDefault(a.Key), items));
+                continue;
+            }
 
             var heading = a.Text[view.T.Index];
             var fallback = false;

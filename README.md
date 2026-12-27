@@ -45,6 +45,8 @@ then case-insensitively.
 - **KJV** follows the TSK's own rule: each anchor is the next occurrence after the previous one.
 - **Other translations**: anchors that occur once are placed first. An anchor occurring more
   than once takes its first occurrence not already covered by another anchor.
+- **Whole-verse anchors** (`"whole_verse": true`) have no phrase. They cover their whole verse
+  record, and are added after the phrases have been placed.
 
 Anchors are not meant to overlap, but some do. The text is cut at every anchor boundary, and
 a piece of text covered by several anchors opens all of them, innermost first. It is marked
