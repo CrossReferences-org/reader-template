@@ -80,7 +80,7 @@ pane.MapGet("/preview", Results<RazorComponentResult<PreviewFragment>, NotFound>
     if (corpus.Find(tr) is not { } view || string.IsNullOrEmpty(k)) return TypedResults.NotFound();
     var model = PaneBuilder.ForPreview(corpus, view, k.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries));
     if (model is null) return TypedResults.NotFound();
-    http.Response.Headers.CacheControl = "public, max-age=86400";
+    CacheFragment(http);
     return new RazorComponentResult<PreviewFragment>(new { Model = model });
 });
 
@@ -90,6 +90,14 @@ app.Run();
 
 static RazorComponentResult<PaneFragment> Fragment(HttpContext http, PaneModel model)
 {
-    http.Response.Headers.CacheControl = "public, max-age=86400";
+    CacheFragment(http);
     return new RazorComponentResult<PaneFragment>(new { Model = model });
+}
+
+// Fragments change only with the data, so browsers keep them a day. Not while developing:
+// a reload should show what the server builds now.
+static void CacheFragment(HttpContext http)
+{
+    var dev = http.RequestServices.GetRequiredService<IWebHostEnvironment>().IsDevelopment();
+    http.Response.Headers.CacheControl = dev ? "no-cache" : "public, max-age=86400";
 }

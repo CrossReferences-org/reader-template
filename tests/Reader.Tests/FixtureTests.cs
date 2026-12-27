@@ -130,11 +130,11 @@ public partial class FixtureTests
                 ["end"] = p.End,
                 ["match"] = v.Text[p.Start..p.End],
                 ["colour"] = view.Colour[p.Anchor.Key],
-                ["case_fallback"] = v.Text[p.Start..p.End] != p.Anchor.Text[tr],
+                ["case_fallback"] = !p.Anchor.WholeVerse && v.Text[p.Start..p.End] != p.Anchor.Text[tr],
             }).ToArray());
         }
         AddKeys(o, "not_found", v.Anchors.Where(a => a.Text[tr].Length > 0 && !placed.Contains(a.Key)));
-        AddKeys(o, "no_phrase", v.Anchors.Where(a => a.Text[tr].Length == 0));
+        AddKeys(o, "no_phrase", v.Anchors.Where(a => a.Text[tr].Length == 0 && !placed.Contains(a.Key)));
         if (v.Placements.Length > 0) o["segments"] = Segments(view, v);
         return o;
     }

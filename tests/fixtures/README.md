@@ -14,7 +14,7 @@ Each case's `rule` says in words what it shows.
 
 ## Data updates don't affect these
 
-The records are copies, taken from the data in October 2026, and they stay as they are when
+The records are copies, taken from the data in October 2026 (`whole-verse`: December 2026), and they stay as they are when
 the data changes. A corrected word in the BSB, or a new cross-reference, does not touch
 them. They test the rules, not the current text. Two edits were made to the copied records:
 
@@ -28,7 +28,8 @@ Per translation (`KJV`, `BSB`, `AOV`):
 
 - `stats`: totals over the case's anchors.
   - `not_found`: the phrase is not in the verse.
-  - `no_phrase`: the translation has no phrase for that anchor.
+  - `no_phrase`: the translation has no phrase for that anchor. A placed whole-verse anchor is
+    not counted here.
   - `occur_more_than_once`: the phrase is found more than once (outside the KJV).
   - `no_free_occurrence`: every one of those occurrences overlaps an anchor already placed.
   - Anchors on a verse the translation omits are not counted.

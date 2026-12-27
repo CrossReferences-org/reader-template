@@ -233,6 +233,18 @@
         {"verse_id": 220100, "sort": 2, "kjv": "beasts", "bsb": "beasts", "aov": "diere", "s21": "bêtes", "refs": [[309860, 309870]]}
       ],
       "panes": [{"keys": ["220100.2"]}]
+    },
+    {
+      "name": "whole-verse",
+      "rule": "An anchor with whole_verse has no phrase: it covers its whole verse record, and the pane shows a label for it. John 11:35.",
+      "bible_verses": [
+        {"id": 266310, "book_id": 43, "kjv_ch": 11, "kjv_vs": 33, "kjv_sort": 1, "kjv_text": "When Jesus therefore saw her weeping, and the Jews also weeping which came with her, he groaned in the spirit, and was troubled,", "bsb_ch": 11, "bsb_vs": 33, "bsb_sort": 1, "bsb_text": "When Jesus saw her weeping, and the Jews who had come with her also weeping, He was deeply moved in spirit and troubled.", "aov_ch": 11, "aov_vs": 33, "aov_sort": 1, "aov_text": "Toe Jesus haar dan sien ween en die Jode wat saam met haar gekom het, ook sien ween, het Hy geweldig bewoë geword in sy gees en Hom ontstel"},
+        {"id": 266330, "book_id": 43, "kjv_ch": 11, "kjv_vs": 35, "kjv_sort": 1, "kjv_text": "Jesus wept.", "bsb_ch": 11, "bsb_vs": 35, "bsb_sort": 1, "bsb_text": "Jesus wept.", "aov_ch": 11, "aov_vs": 35, "aov_sort": 1, "aov_text": "Jesus het geween."}
+      ],
+      "cross_references": [
+        {"verse_id": 266330, "sort": 1, "whole_verse": true, "kjv": "", "bsb": "", "aov": "", "s21": "", "refs": [[266310]]}
+      ],
+      "panes": [{"keys": ["266330.1"]}, {"verse_of": 266330}, {"verse_of": 266310}]
     }
   ]
 }

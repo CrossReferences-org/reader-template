@@ -39,6 +39,15 @@
     /** What the pane shows, so it can be reopened on Back: { a: segment keys } or { v: verse }. */
     let selection = null;
 
+    // Browsers keep panes for a day. This goes into their URLs and is bumped whenever their
+    // markup changes, so this script never gets a copy made for an older one.
+    const PANE_VERSION = '1';
+    const paneUrl = path => {
+        const url = new URL(resolve(path));
+        url.searchParams.set('pv', PANE_VERSION);
+        return url;
+    };
+
     async function loadPane(path, open = true) {
         const reader = page();
         const body = doc.getElementById('pane-body');
@@ -50,7 +59,7 @@
         body.setAttribute('aria-busy', 'true');
 
         try {
-            const res = await fetch(resolve(path), { signal: request.signal });
+            const res = await fetch(paneUrl(path), { signal: request.signal });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const html = await res.text();
             if (request !== inFlight) return;
@@ -148,7 +157,7 @@
 
         box.setAttribute('aria-busy', 'true');
         try {
-            const res = await fetch(resolve(`pane/${page().dataset.tr}/preview?k=${encodeURIComponent(row.dataset.k)}`));
+            const res = await fetch(paneUrl(`pane/${page().dataset.tr}/preview?k=${encodeURIComponent(row.dataset.k)}`));
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             box.innerHTML = await res.text();
             box.dataset.loaded = '1';

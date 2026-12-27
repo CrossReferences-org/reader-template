@@ -40,7 +40,7 @@ public sealed class Fragment(int id, int bookId, Coord[] coords)
 }
 
 /// <summary>One row of cross_references.json.</summary>
-public sealed class Anchor(int verseId, int sort, string[] text, int[][] refs)
+public sealed class Anchor(int verseId, int sort, string[] text, bool wholeVerse, int[][] refs)
 {
     public int VerseId { get; } = verseId;
     public int Sort { get; } = sort;
@@ -50,6 +50,9 @@ public sealed class Anchor(int verseId, int sort, string[] text, int[][] refs)
 
     /// <summary>Anchor phrase per translation index; empty when the translation has none.</summary>
     public string[] Text { get; } = text;
+
+    /// <summary>The anchor is its whole verse record rather than a phrase in it; <see cref="Text"/> is empty.</summary>
+    public bool WholeVerse { get; } = wholeVerse;
 
     /// <summary>Each inner array is one reference, possibly spanning several verse records.</summary>
     public int[][] Refs { get; } = refs;
