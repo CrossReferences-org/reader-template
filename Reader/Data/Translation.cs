@@ -83,7 +83,7 @@ public sealed record UiText(
         GoTo: "Go to {0}",
         GoToReference: "Go to a reference",
         AttributionBefore: "Cross references from",
-        AttributionAfter: "(CC BY 4.0), built on the Treasury of Scripture Knowledge.",
+        AttributionAfter: "(CC0 1.0), built on the Treasury of Scripture Knowledge.",
         Description: "Read {0} with phrase-level cross references.");
 
     private static readonly UiText Afrikaans = new(
@@ -103,7 +103,7 @@ public sealed record UiText(
         GoTo: "Gaan na {0}",
         GoToReference: "Gaan na ’n verwysing",
         AttributionBefore: "Kruisverwysings van",
-        AttributionAfter: "(CC BY 4.0), gebou op die Treasury of Scripture Knowledge.",
+        AttributionAfter: "(CC0 1.0), gebou op die Treasury of Scripture Knowledge.",
         Description: "Lees {0} met kruisverwysings op frasevlak.");
 
     private static readonly UiText French = new(
@@ -123,7 +123,7 @@ public sealed record UiText(
         GoTo: "Aller à {0}",
         GoToReference: "Aller à une référence",
         AttributionBefore: "Références croisées de",
-        AttributionAfter: "(CC BY 4.0), fondées sur le Treasury of Scripture Knowledge.",
+        AttributionAfter: "(CC0 1.0), fondées sur le Treasury of Scripture Knowledge.",
         Description: "Lire {0} avec des références croisées au niveau de la phrase.");
 
     public static UiText For(Language language) => language switch
