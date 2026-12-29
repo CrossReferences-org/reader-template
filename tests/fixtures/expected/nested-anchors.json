@@ -290,5 +290,116 @@
         }
       }
     ]
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 3,
+      "placed": 3,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 1
+    },
+    "verses": [
+      {
+        "verse": "Exode 3:14",
+        "records": [15940],
+        "text": "Dieu dit à Moïse: Je suis celui qui suis. Et il ajouta: C'est ainsi que tu répondras aux enfants d'Israël: Celui qui s'appelle \"je suis\" m'a envoyé vers vous.",
+        "cited_by": ["16590.2"]
+      },
+      {
+        "verse": "Exode 6:3",
+        "records": [16590],
+        "text": "Je suis apparu à Abraham, à Isaac et à Jacob, comme le Dieu tout-puissant; mais je n'ai pas été connu d'eux sous mon nom, l'Éternel.",
+        "placed": [
+          {"key":"16590.1","start":55,"end":73,"match":"Dieu tout-puissant","colour":1,"case_fallback":false},
+          {
+            "key": "16590.2",
+            "start": 113,
+            "end": 131,
+            "match": "mon nom, l'Éternel",
+            "colour": 2,
+            "case_fallback": false
+          },
+          {
+            "key": "16590.3",
+            "start": 113,
+            "end": 131,
+            "match": "mon nom, l'Éternel",
+            "colour": 2,
+            "case_fallback": false
+          }
+        ],
+        "segments": [
+          ["Je suis apparu à Abraham, à Isaac et à Jacob, comme le ",[]],
+          ["Dieu tout-puissant",["16590.1"]],
+          ["; mais je n'ai pas été connu d'eux sous ",[]],
+          ["mon nom, l'Éternel",["16590.2","16590.3"]],
+          [".",[]]
+        ]
+      },
+      {
+        "verse": "Psaumes 83:19",
+        "records": [153230],
+        "text": "Qu'ils sachent que toi seul, dont le nom est l'Éternel, Tu es le Très-Haut sur toute la terre!",
+        "cited_by": ["16590.3"]
+      }
+    ],
+    "panes": [
+      {
+        "request": {"keys":["16590.2","16590.3"]},
+        "pane": {
+          "title": "Exode 6:3",
+          "groups": [
+            {
+              "key": "16590.2",
+              "heading": "mon nom, l'Éternel",
+              "kjv_fallback": false,
+              "kjv_note": "JEHOVAH",
+              "colour": 2,
+              "items": [{"label":"Exode 3:14","href":"2/3/LSG#v14"}]
+            },
+            {
+              "key": "16590.3",
+              "heading": "mon nom, l'Éternel",
+              "kjv_fallback": false,
+              "kjv_note": "JAH",
+              "colour": 2,
+              "items": [{"label":"Psaumes 83:19","href":"19/83/LSG#v19"}]
+            }
+          ],
+          "cited_by": null
+        }
+      },
+      {
+        "request": {"verse_of":16590},
+        "pane": {
+          "title": "Exode 6:3",
+          "groups": [
+            {
+              "key": "16590.2",
+              "heading": "mon nom, l'Éternel",
+              "kjv_fallback": false,
+              "kjv_note": "JEHOVAH",
+              "colour": 2,
+              "items": [{"label":"Exode 3:14","href":"2/3/LSG#v14"}]
+            },
+            {
+              "key": "16590.3",
+              "heading": "mon nom, l'Éternel",
+              "kjv_fallback": false,
+              "kjv_note": "JAH",
+              "colour": 2,
+              "items": [{"label":"Psaumes 83:19","href":"19/83/LSG#v19"}]
+            }
+          ],
+          "cited_by": null
+        }
+      }
+    ]
   }
 }

@@ -200,5 +200,77 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 7,
+      "placed": 7,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Marc 12:14",
+        "records": [247610,247615],
+        "text": "Et ils vinrent lui dire: Maître, nous savons que tu es vrai, et que tu ne t'inquiètes de personne; car tu ne regardes pas à l'apparence des hommes, et tu enseignes la voie de Dieu selon la vérité. Est-il permis, ou non, de payer le tribut à César? Devons-nous payer, ou ne pas payer?",
+        "placed": [
+          {"key":"247610.1","start":25,"end":31,"match":"Maître","colour":1,"case_fallback":false},
+          {"key":"247610.2","start":33,"end":44,"match":"nous savons","colour":2,"case_fallback":false},
+          {
+            "key": "247610.3",
+            "start": 71,
+            "end": 97,
+            "match": "ne t'inquiètes de personne",
+            "colour": 3,
+            "case_fallback": false
+          },
+          {
+            "key": "247610.4",
+            "start": 124,
+            "end": 146,
+            "match": "l'apparence des hommes",
+            "colour": 4,
+            "case_fallback": false
+          },
+          {"key":"247610.5","start":197,"end":210,"match":"Est-il permis","colour":1,"case_fallback":false}
+        ],
+        "segments": [
+          ["Et ils vinrent lui dire: ",[]],
+          ["Maître",["247610.1"]],
+          [", ",[]],
+          ["nous savons",["247610.2"]],
+          [" que tu es vrai, et que tu ",[]],
+          ["ne t'inquiètes de personne",["247610.3"]],
+          ["; car tu ne regardes pas à ",[]],
+          ["l'apparence des hommes",["247610.4"]],
+          [", et tu enseignes la voie de Dieu selon la vérité. ",[]],
+          ["Est-il permis",["247610.5"]],
+          [", ou non, de payer le tribut à César? Devons-nous payer, ou ne pas payer?",[]]
+        ]
+      },
+      {
+        "verse": "Marc 12:15",
+        "records": [247620],
+        "text": "Jésus, connaissant leur hypocrisie, leur répondit: Pourquoi me tentez-vous? Apportez-moi un denier, afin que je le voie.",
+        "placed": [
+          {"key":"247620.1","start":7,"end":18,"match":"connaissant","colour":1,"case_fallback":false},
+          {"key":"247620.2","start":51,"end":59,"match":"Pourquoi","colour":2,"case_fallback":false}
+        ],
+        "segments": [
+          ["Jésus, ",[]],
+          ["connaissant",["247620.1"]],
+          [" leur hypocrisie, leur répondit: ",[]],
+          ["Pourquoi",["247620.2"]],
+          [" me tentez-vous? Apportez-moi un denier, afin que je le voie.",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

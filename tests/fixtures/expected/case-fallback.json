@@ -97,5 +97,38 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 2,
+      "placed": 2,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Genèse 2:4",
+        "records": [350,355],
+        "text": "Voici les origines des cieux et de la terre, quand ils furent créés. Lorsque l'Éternel Dieu fit une terre et des cieux,",
+        "placed": [
+          {"key":"350.1","start":10,"end":18,"match":"origines","colour":1,"case_fallback":false},
+          {"key":"355.1","start":79,"end":91,"match":"Éternel Dieu","colour":2,"case_fallback":false}
+        ],
+        "segments": [
+          ["Voici les ",[]],
+          ["origines",["350.1"]],
+          [" des cieux et de la terre, quand ils furent créés. Lorsque l'",[]],
+          ["Éternel Dieu",["355.1"]],
+          [" fit une terre et des cieux,",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

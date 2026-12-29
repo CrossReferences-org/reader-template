@@ -181,5 +181,68 @@
         }
       }
     ]
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 2,
+      "placed": 2,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Daniel 7:3",
+        "records": [220100],
+        "text": "Et quatre grands animaux sortirent de la mer, différents l'un de l'autre.",
+        "placed": [
+          {"key":"220100.1","start":3,"end":9,"match":"quatre","colour":1,"case_fallback":false},
+          {"key":"220100.2","start":17,"end":24,"match":"animaux","colour":2,"case_fallback":false}
+        ],
+        "segments": [
+          ["Et ",[]],
+          ["quatre",["220100.1"]],
+          [" grands ",[]],
+          ["animaux",["220100.2"]],
+          [" sortirent de la mer, différents l'un de l'autre.",[]]
+        ]
+      },
+      {
+        "verse": "Apocalypse 12:18",
+        "records": [309860],
+        "text": "Et il se tint sur le sable de la mer.",
+        "cited_by": ["220100.2"]
+      },
+      {
+        "verse": "Apocalypse 13:1",
+        "records": [309870],
+        "text": "Puis je vis monter de la mer une bête qui avait dix cornes et sept têtes, et sur ses cornes dix diadèmes, et sur ses têtes des noms de blasphème.",
+        "cited_by": ["220100.2"]
+      }
+    ],
+    "panes": [
+      {
+        "request": {"keys":["220100.2"]},
+        "pane": {
+          "title": "Daniel 7:3",
+          "groups": [
+            {
+              "key": "220100.2",
+              "heading": "animaux",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 2,
+              "items": [{"label":"Apocalypse 12:18; 13:1","href":"66/12/LSG#v18"}]
+            }
+          ],
+          "cited_by": null
+        }
+      }
+    ]
   }
 }

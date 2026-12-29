@@ -16,7 +16,8 @@ Each case's `rule` says in words what it shows.
 
 The records are copies, taken from the data in October 2026 (`whole-verse`: December 2026), and they stay as they are when
 the data changes. A corrected word in the BSB, or a new cross-reference, does not touch
-them. They test the rules, not the current text. Two edits were made to the copied records:
+them. They test the rules, not the current text. The LSG fields were added
+in December 2026, from v3.2 of the data. Two edits were made to the copied records:
 
 - Only the anchors on a case's main verses are included, and their `refs` are cut down to the
   references the case is about, or to `[]`.
@@ -24,7 +25,7 @@ them. They test the rules, not the current text. Two edits were made to the copi
 
 ## Expected output
 
-Per translation (`KJV`, `BSB`, `AOV`):
+Per translation (`KJV`, `BSB`, `AOV`, `LSG`):
 
 - `stats`: totals over the case's anchors.
   - `not_found`: the phrase is not in the verse.

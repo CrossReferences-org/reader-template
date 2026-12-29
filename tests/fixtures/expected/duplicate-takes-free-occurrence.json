@@ -127,5 +127,54 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 3,
+      "placed": 3,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Galates 4:21",
+        "records": [292280],
+        "text": "Dites-moi, vous qui voulez être sous la loi, n'entendez-vous point la loi?",
+        "placed": [
+          {
+            "key": "292280.1",
+            "start": 20,
+            "end": 43,
+            "match": "voulez être sous la loi",
+            "colour": 1,
+            "case_fallback": false
+          },
+          {
+            "key": "292280.2",
+            "start": 45,
+            "end": 66,
+            "match": "n'entendez-vous point",
+            "colour": 2,
+            "case_fallback": false
+          },
+          {"key":"292280.3","start":67,"end":74,"match":"la loi?","colour":3,"case_fallback":false}
+        ],
+        "segments": [
+          ["Dites-moi, vous qui ",[]],
+          ["voulez être sous la loi",["292280.1"]],
+          [", ",[]],
+          ["n'entendez-vous point",["292280.2"]],
+          [" ",[]],
+          ["la loi?",["292280.3"]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

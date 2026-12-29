@@ -73,5 +73,29 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 1,
+      "placed": 1,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Nombres 26:16",
+        "records": [45060],
+        "text": "d'Ozni, la famille des Oznites; d'Éri, la famille des Érites;",
+        "placed": [{"key":"45060.1","start":0,"end":6,"match":"d'Ozni","colour":1,"case_fallback":false}],
+        "segments": [["d'Ozni",["45060.1"]],[", la famille des Oznites; d'Éri, la famille des Érites;",[]]]
+      }
+    ],
+    "panes": []
   }
 }

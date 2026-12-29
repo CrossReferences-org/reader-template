@@ -125,5 +125,45 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 2,
+      "placed": 2,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Genèse 1:5",
+        "records": [50],
+        "text": "Dieu appela la lumière jour, et il appela les ténèbres nuit. Ainsi, il y eut un soir, et il y eut un matin: ce fut le premier jour.",
+        "placed": [
+          {"key":"50.1","start":5,"end":27,"match":"appela la lumière jour","colour":1,"case_fallback":false},
+          {
+            "key": "50.2",
+            "start": 68,
+            "end": 106,
+            "match": "il y eut un soir, et il y eut un matin",
+            "colour": 2,
+            "case_fallback": false
+          }
+        ],
+        "segments": [
+          ["Dieu ",[]],
+          ["appela la lumière jour",["50.1"]],
+          [", et il appela les ténèbres nuit. Ainsi, ",[]],
+          ["il y eut un soir, et il y eut un matin",["50.2"]],
+          [": ce fut le premier jour.",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

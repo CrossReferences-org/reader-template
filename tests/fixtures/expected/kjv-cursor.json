@@ -167,5 +167,66 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 6,
+      "placed": 6,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "2 Chroniques 2:1",
+        "records": [112170],
+        "text": "Salomon ordonna que l'on bâtît une maison au nom de l'Éternel et une maison royale pour lui.",
+        "placed": [
+          {"key":"112170.1","start":8,"end":15,"match":"ordonna","colour":1,"case_fallback":false},
+          {"key":"112170.2","start":45,"end":61,"match":"nom de l'Éternel","colour":2,"case_fallback":false},
+          {"key":"112170.3","start":69,"end":82,"match":"maison royale","colour":3,"case_fallback":false}
+        ],
+        "segments": [
+          ["Salomon ",[]],
+          ["ordonna",["112170.1"]],
+          [" que l'on bâtît une maison au ",[]],
+          ["nom de l'Éternel",["112170.2"]],
+          [" et une ",[]],
+          ["maison royale",["112170.3"]],
+          [" pour lui.",[]]
+        ]
+      },
+      {
+        "verse": "Psaumes 60:13",
+        "records": [148670],
+        "text": "Donne-nous du secours contre la détresse! Le secours de l'homme n'est que vanité.",
+        "placed": [
+          {
+            "key": "148670.1",
+            "start": 0,
+            "end": 21,
+            "match": "Donne-nous du secours",
+            "colour": 1,
+            "case_fallback": false
+          },
+          {"key":"148670.3","start":45,"end":63,"match":"secours de l'homme","colour":2,"case_fallback":false},
+          {"key":"148670.2","start":74,"end":80,"match":"vanité","colour":3,"case_fallback":false}
+        ],
+        "segments": [
+          ["Donne-nous du secours",["148670.1"]],
+          [" contre la détresse! Le ",[]],
+          ["secours de l'homme",["148670.3"]],
+          [" n'est que ",[]],
+          ["vanité",["148670.2"]],
+          [".",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

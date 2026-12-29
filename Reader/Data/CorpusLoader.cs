@@ -21,11 +21,12 @@ public static class CorpusLoader
         int Id, int BookId,
         int KjvCh, int KjvVs, int KjvSort, string? KjvText,
         int BsbCh, int BsbVs, int BsbSort, string? BsbText,
-        int AovCh, int AovVs, int AovSort, string? AovText);
+        int AovCh, int AovVs, int AovSort, string? AovText,
+        int LsgCh, int LsgVs, int LsgSort, string? LsgText);
 
     private sealed record RawS21Verse(int Id, int S21Ch, int S21Vs, int S21Sort, string? S21Text);
 
-    private sealed record RawAnchor(int VerseId, int Sort, string? Kjv, string? Bsb, string? Aov, string? S21, bool? WholeVerse, int[][]? Refs);
+    private sealed record RawAnchor(int VerseId, int Sort, string? Kjv, string? Bsb, string? Aov, string? Lsg, string? S21, bool? WholeVerse, int[][]? Refs);
 
     private static readonly JsonSerializerOptions Options = new()
     {
@@ -50,6 +51,7 @@ public static class CorpusLoader
             coords[Translation.Kjv.Index] = new(v.KjvCh, v.KjvVs, v.KjvSort, Clean(v.KjvText));
             coords[Translation.Bsb.Index] = new(v.BsbCh, v.BsbVs, v.BsbSort, Clean(v.BsbText));
             coords[Translation.Aov.Index] = new(v.AovCh, v.AovVs, v.AovSort, Clean(v.AovText));
+            coords[Translation.Lsg.Index] = new(v.LsgCh, v.LsgVs, v.LsgSort, Clean(v.LsgText));
             coords[Translation.S21.Index] = new(0, 0, 0, "");
             fragments[v.Id] = new Fragment(v.Id, v.BookId, coords);
         }
@@ -76,7 +78,7 @@ public static class CorpusLoader
         foreach (var x in Read<List<RawAnchor>>(directory, "cross_references.json"))
         {
             if (!fragments.ContainsKey(x.VerseId)) { orphans++; continue; }
-            var a = new Anchor(x.VerseId, x.Sort, [Clean(x.Kjv), Clean(x.Bsb), Clean(x.Aov), Clean(x.S21)], x.WholeVerse == true, x.Refs ?? []);
+            var a = new Anchor(x.VerseId, x.Sort, [Clean(x.Kjv), Clean(x.Bsb), Clean(x.Aov), Clean(x.Lsg), Clean(x.S21)], x.WholeVerse == true, x.Refs ?? []);
             anchors[a.Key] = a;
         }
         if (orphans > 0) log.LogWarning("{Count} anchors point at verse records that do not exist", orphans);

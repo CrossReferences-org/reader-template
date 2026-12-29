@@ -295,5 +295,136 @@
         }
       }
     ]
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 5,
+      "placed": 4,
+      "no_phrase": 1,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Daniel 9:3",
+        "records": [220650],
+        "text": "Je tournai ma face vers le Seigneur Dieu, afin de recourir à la prière et aux supplications, en jeûnant et en prenant le sac et la cendre.",
+        "cited_by": ["246410.3"]
+      },
+      {
+        "verse": "Matthieu 12:45",
+        "records": [236080],
+        "text": "Il s'en va, et il prend avec lui sept autres esprits plus méchants que lui; ils entrent dans la maison, s'y établissent, et la dernière condition de cet homme est pire que la première. Il en sera de même pour cette génération méchante.",
+        "cited_by": ["237950.1"]
+      },
+      {
+        "verse": "Matthieu 17:21",
+        "records": [237950],
+        "text": "Mais cette sorte de démon ne sort que par la prière et par le jeûne.",
+        "cited_by": ["246410.2"],
+        "placed": [
+          {
+            "key": "237950.1",
+            "start": 5,
+            "end": 25,
+            "match": "cette sorte de démon",
+            "colour": 1,
+            "case_fallback": false
+          },
+          {
+            "key": "237950.2",
+            "start": 45,
+            "end": 67,
+            "match": "prière et par le jeûne",
+            "colour": 2,
+            "case_fallback": false
+          }
+        ],
+        "segments": [
+          ["Mais ",[]],
+          ["cette sorte de démon",["237950.1"]],
+          [" ne sort que par la ",[]],
+          ["prière et par le jeûne",["237950.2"]],
+          [".",[]]
+        ]
+      },
+      {
+        "verse": "Marc 9:29",
+        "records": [246410],
+        "text": "Il leur dit: Cette espèce-là ne peut sortir que par la prière.",
+        "placed": [
+          {"key":"246410.1","start":13,"end":28,"match":"Cette espèce-là","colour":1,"case_fallback":false},
+          {"key":"246410.2","start":52,"end":61,"match":"la prière","colour":2,"case_fallback":false}
+        ],
+        "no_phrase": ["246410.3"],
+        "segments": [
+          ["Il leur dit: ",[]],
+          ["Cette espèce-là",["246410.1"]],
+          [" ne peut sortir que par ",[]],
+          ["la prière",["246410.2"]],
+          [".",[]]
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "request": {"verse_of":246410},
+        "pane": {
+          "title": "Marc 9:29",
+          "groups": [
+            {
+              "key": "246410.2",
+              "heading": "la prière",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 2,
+              "items": [{"label":"Matthieu 17:21","href":"40/17/LSG#v21"}]
+            },
+            {
+              "key": "246410.3",
+              "heading": "fasting",
+              "kjv_fallback": true,
+              "kjv_note": null,
+              "colour": 0,
+              "items": [{"label":"Daniel 9:3","href":"27/9/LSG#v3"}]
+            }
+          ],
+          "cited_by": null
+        }
+      },
+      {
+        "request": {"verse_of":237950},
+        "pane": {
+          "title": "Matthieu 17:21",
+          "groups": [
+            {
+              "key": "237950.1",
+              "heading": "cette sorte de démon",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 1,
+              "items": [{"label":"Matthieu 12:45","href":"40/12/LSG#v45"}]
+            }
+          ],
+          "cited_by": {
+            "heading": "Matthieu 17:21 est cité par 1",
+            "entries": [
+              {
+                "label": "Marc 9:29",
+                "href": "41/9/LSG#v29",
+                "keys": "246410.2",
+                "phrases": "la prière",
+                "dimmed": false
+              }
+            ]
+          }
+        }
+      }
+    ]
   }
 }

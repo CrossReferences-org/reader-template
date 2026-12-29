@@ -176,5 +176,70 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 5,
+      "placed": 5,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Actes 3:19",
+        "records": [270900],
+        "text": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés,",
+        "placed": [
+          {"key":"270900.1","start":0,"end":13,"match":"Repentez-vous","colour":1,"case_fallback":false},
+          {"key":"270900.2","start":22,"end":39,"match":"convertissez-vous","colour":2,"case_fallback":false},
+          {"key":"270900.3","start":68,"end":75,"match":"effacés","colour":3,"case_fallback":false}
+        ],
+        "segments": [
+          ["Repentez-vous",["270900.1"]],
+          [" donc et ",[]],
+          ["convertissez-vous",["270900.2"]],
+          [", pour que vos péchés soient ",[]],
+          ["effacés",["270900.3"]],
+          [",",[]]
+        ]
+      },
+      {
+        "verse": "Actes 3:20",
+        "records": [270905,270910],
+        "text": "afin que des temps de rafraîchissement viennent de la part du Seigneur, et qu'il envoie celui qui vous a été destiné, Jésus-Christ,",
+        "placed": [
+          {
+            "key": "270905.1",
+            "start": 13,
+            "end": 38,
+            "match": "temps de rafraîchissement",
+            "colour": 1,
+            "case_fallback": false
+          },
+          {
+            "key": "270910.1",
+            "start": 81,
+            "end": 116,
+            "match": "envoie celui qui vous a été destiné",
+            "colour": 2,
+            "case_fallback": false
+          }
+        ],
+        "segments": [
+          ["afin que des ",[]],
+          ["temps de rafraîchissement",["270905.1"]],
+          [" viennent de la part du Seigneur, et qu'il ",[]],
+          ["envoie celui qui vous a été destiné",["270910.1"]],
+          [", Jésus-Christ,",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

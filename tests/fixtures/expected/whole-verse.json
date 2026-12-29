@@ -238,5 +238,85 @@
         }
       }
     ]
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 1,
+      "placed": 1,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Jean 11:33",
+        "records": [266310],
+        "text": "Jésus, la voyant pleurer, elle et les Juifs qui étaient venus avec elle, frémit en son esprit, et fut tout ému.",
+        "cited_by": ["266330.1"]
+      },
+      {
+        "verse": "Jean 11:35",
+        "records": [266330],
+        "text": "Jésus pleura.",
+        "placed": [
+          {"key":"266330.1","start":0,"end":13,"match":"Jésus pleura.","colour":1,"case_fallback":false}
+        ],
+        "segments": [["Jésus pleura.",["266330.1"]]]
+      }
+    ],
+    "panes": [
+      {
+        "request": {"keys":["266330.1"]},
+        "pane": {
+          "title": "Jean 11:35",
+          "groups": [
+            {
+              "key": "266330.1",
+              "heading": "* Verset entier",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 1,
+              "items": [{"label":"Jean 11:33","href":"43/11/LSG#v33"}]
+            }
+          ],
+          "cited_by": null
+        }
+      },
+      {
+        "request": {"verse_of":266330},
+        "pane": {
+          "title": "Jean 11:35",
+          "groups": [
+            {
+              "key": "266330.1",
+              "heading": "* Verset entier",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 1,
+              "items": [{"label":"Jean 11:33","href":"43/11/LSG#v33"}]
+            }
+          ],
+          "cited_by": null
+        }
+      },
+      {
+        "request": {"verse_of":266310},
+        "pane": {
+          "title": "Jean 11:33",
+          "groups": [],
+          "cited_by": {
+            "heading": "Jean 11:33 est cité par 1",
+            "entries": [
+              {"label":"Jean 11:35","href":"43/11/LSG#v35","keys":"266330.1","phrases":"","dimmed":false}
+            ]
+          }
+        }
+      }
+    ]
   }
 }

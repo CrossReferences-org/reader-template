@@ -11,10 +11,11 @@ public sealed class Translation
     public static readonly Translation Kjv = new(0, "KJV", "English (KJV)", Language.English, sequential: true);
     public static readonly Translation Bsb = new(1, "BSB", "English (BSB)", Language.English, sequential: false);
     public static readonly Translation Aov = new(2, "AOV", "Afrikaans", Language.Afrikaans, sequential: false);
-    public static readonly Translation S21 = new(3, "S21", "Français", Language.French, sequential: false);
+    public static readonly Translation Lsg = new(3, "LSG", "Français (LSG)", Language.French, sequential: false);
+    public static readonly Translation S21 = new(4, "S21", "Français (S21)", Language.French, sequential: false);
 
-    public static readonly IReadOnlyList<Translation> All = [Kjv, Bsb, Aov, S21];
-    public const int Count = 4;
+    public static readonly IReadOnlyList<Translation> All = [Kjv, Bsb, Aov, Lsg, S21];
+    public const int Count = 5;
 
     private Translation(int index, string code, string label, Language language, bool sequential)
     {

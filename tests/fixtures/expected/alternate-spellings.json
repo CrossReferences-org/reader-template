@@ -505,5 +505,177 @@
         }
       }
     ]
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 11,
+      "placed": 11,
+      "no_phrase": 0,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 2
+    },
+    "verses": [
+      {
+        "verse": "Genèse 12:6",
+        "records": [3050],
+        "text": "Abram parcourut le pays jusqu'au lieu nommé Sichem, jusqu'aux chênes de Moré. Les Cananéens étaient alors dans le pays.",
+        "placed": [
+          {"key":"3050.1","start":6,"end":23,"match":"parcourut le pays","colour":1,"case_fallback":false},
+          {"key":"3050.2","start":44,"end":50,"match":"Sichem","colour":2,"case_fallback":false},
+          {"key":"3050.3","start":44,"end":50,"match":"Sichem","colour":2,"case_fallback":false},
+          {"key":"3050.4","start":44,"end":50,"match":"Sichem","colour":2,"case_fallback":false},
+          {"key":"3050.5","start":72,"end":76,"match":"Moré","colour":3,"case_fallback":false},
+          {"key":"3050.6","start":82,"end":91,"match":"Cananéens","colour":4,"case_fallback":false}
+        ],
+        "segments": [
+          ["Abram ",[]],
+          ["parcourut le pays",["3050.1"]],
+          [" jusqu'au lieu nommé ",[]],
+          ["Sichem",["3050.2","3050.3","3050.4"]],
+          [", jusqu'aux chênes de ",[]],
+          ["Moré",["3050.5"]],
+          [". Les ",[]],
+          ["Cananéens",["3050.6"]],
+          [" étaient alors dans le pays.",[]]
+        ]
+      },
+      {
+        "verse": "Genèse 12:8",
+        "records": [3070],
+        "text": "Il se transporta de là vers la montagne, à l'orient de Béthel, et il dressa ses tentes, ayant Béthel à l'occident et Aï à l'orient. Il bâtit encore là un autel à l'Éternel, et il invoqua le nom de l'Éternel.",
+        "placed": [
+          {"key":"3070.1","start":45,"end":61,"match":"orient de Béthel","colour":1,"case_fallback":false},
+          {"key":"3070.2","start":117,"end":119,"match":"Aï","colour":2,"case_fallback":false},
+          {"key":"3070.3","start":117,"end":119,"match":"Aï","colour":2,"case_fallback":false},
+          {"key":"3070.4","start":117,"end":119,"match":"Aï","colour":2,"case_fallback":false},
+          {
+            "key": "3070.5",
+            "start": 179,
+            "end": 206,
+            "match": "invoqua le nom de l'Éternel",
+            "colour": 3,
+            "case_fallback": false
+          }
+        ],
+        "segments": [
+          ["Il se transporta de là vers la montagne, à l'",[]],
+          ["orient de Béthel",["3070.1"]],
+          [", et il dressa ses tentes, ayant Béthel à l'occident et ",[]],
+          ["Aï",["3070.2","3070.3","3070.4"]],
+          [" à l'orient. Il bâtit encore là un autel à l'Éternel, et il ",[]],
+          ["invoqua le nom de l'Éternel",["3070.5"]],
+          [".",[]]
+        ]
+      },
+      {
+        "verse": "Genèse 33:18",
+        "records": [9790],
+        "text": "A son retour de Paddan-Aram, Jacob arriva heureusement à la ville de Sichem, dans le pays de Canaan, et il campa devant la ville.",
+        "cited_by": ["3050.2"]
+      },
+      {
+        "verse": "Josué 7:2",
+        "records": [59790],
+        "text": "Josué envoya de Jéricho des hommes vers Aï, qui est près de Beth-Aven, à l'orient de Béthel. Il leur dit: Montez, et explorez le pays. Et ces hommes montèrent, et explorèrent Aï.",
+        "cited_by": ["3070.2"]
+      },
+      {
+        "verse": "Néhémie 11:31",
+        "records": [126250],
+        "text": "Les fils de Benjamin s'établirent, depuis Guéba, à Micmasch, à Ajja, à Béthel et dans les lieux de son ressort,",
+        "cited_by": ["3070.3"]
+      },
+      {
+        "verse": "Ésaïe 10:28",
+        "records": [179520],
+        "text": "Il marche sur Ajjath, traverse Migron, Laisse ses bagages à Micmasch.",
+        "cited_by": ["3070.4"]
+      },
+      {
+        "verse": "Jean 4:5",
+        "records": [262360],
+        "text": "il arriva dans une ville de Samarie, nommée Sychar, près du champ que Jacob avait donné à Joseph, son fils.",
+        "cited_by": ["3050.3"]
+      },
+      {
+        "verse": "Actes 7:16",
+        "records": [272070],
+        "text": "et ils furent transportés à Sichem, et déposés dans le sépulcre qu'Abraham avait acheté, à prix d'argent, des fils d'Hémor, père de Sichem.",
+        "cited_by": ["3050.4"]
+      }
+    ],
+    "panes": [
+      {
+        "request": {"keys":["3050.2","3050.3","3050.4"]},
+        "pane": {
+          "title": "Genèse 12:6",
+          "groups": [
+            {
+              "key": "3050.2",
+              "heading": "Sichem",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 2,
+              "items": [{"label":"Genèse 33:18","href":"1/33/LSG#v18"}]
+            },
+            {
+              "key": "3050.3",
+              "heading": "Sichem",
+              "kjv_fallback": false,
+              "kjv_note": "Sychar",
+              "colour": 2,
+              "items": [{"label":"Jean 4:5","href":"43/4/LSG#v5"}]
+            },
+            {
+              "key": "3050.4",
+              "heading": "Sichem",
+              "kjv_fallback": false,
+              "kjv_note": null,
+              "colour": 2,
+              "items": [{"label":"Actes 7:16","href":"44/7/LSG#v16"}]
+            }
+          ],
+          "cited_by": null
+        }
+      },
+      {
+        "request": {"keys":["3070.2","3070.3","3070.4"]},
+        "pane": {
+          "title": "Genèse 12:8",
+          "groups": [
+            {
+              "key": "3070.2",
+              "heading": "Aï",
+              "kjv_fallback": false,
+              "kjv_note": "Hai",
+              "colour": 2,
+              "items": [{"label":"Josué 7:2","href":"6/7/LSG#v2"}]
+            },
+            {
+              "key": "3070.3",
+              "heading": "Aï",
+              "kjv_fallback": false,
+              "kjv_note": "Aija",
+              "colour": 2,
+              "items": [{"label":"Néhémie 11:31","href":"16/11/LSG#v31"}]
+            },
+            {
+              "key": "3070.4",
+              "heading": "Aï",
+              "kjv_fallback": false,
+              "kjv_note": "Aiath",
+              "colour": 2,
+              "items": [{"label":"Ésaïe 10:28","href":"23/10/LSG#v28"}]
+            }
+          ],
+          "cited_by": null
+        }
+      }
+    ]
   }
 }

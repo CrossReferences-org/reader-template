@@ -235,5 +235,66 @@
       }
     ],
     "panes": []
+  },
+  "LSG": {
+    "stats": {
+      "anchors": 7,
+      "placed": 5,
+      "no_phrase": 2,
+      "not_found": 0,
+      "case_fallback": 0,
+      "occur_more_than_once": 0,
+      "no_free_occurrence": 0,
+      "verses_with_overlap": 0,
+      "overlap_segments": 0,
+      "shared_span_segments": 0
+    },
+    "verses": [
+      {
+        "verse": "Hébreux 1:1",
+        "records": [300400],
+        "text": "Après avoir autrefois, à plusieurs reprises et de plusieurs manières, parlé à nos pères par les prophètes, Dieu,",
+        "placed": [{"key":"300400.3","start":82,"end":87,"match":"pères","colour":1,"case_fallback":false}],
+        "no_phrase": ["300400.1","300400.2"],
+        "segments": [
+          ["Après avoir autrefois, à plusieurs reprises et de plusieurs manières, parlé à nos ",[]],
+          ["pères",["300400.3"]],
+          [" par les prophètes, Dieu,",[]]
+        ]
+      },
+      {
+        "verse": "Hébreux 1:2",
+        "records": [300405],
+        "text": "dans ces derniers temps, nous a parlé par le Fils,",
+        "placed": [
+          {"key":"300405.1","start":9,"end":23,"match":"derniers temps","colour":1,"case_fallback":false},
+          {"key":"300405.2","start":32,"end":49,"match":"parlé par le Fils","colour":2,"case_fallback":false}
+        ],
+        "segments": [
+          ["dans ces ",[]],
+          ["derniers temps",["300405.1"]],
+          [", nous a ",[]],
+          ["parlé par le Fils",["300405.2"]],
+          [",",[]]
+        ]
+      },
+      {
+        "verse": "Hébreux 11:19",
+        "records": [302665,302670],
+        "text": "Il pensait que Dieu est puissant, même pour ressusciter les morts; aussi le recouvra-t-il par une sorte de résurrection.",
+        "placed": [
+          {"key":"302665.1","start":15,"end":32,"match":"Dieu est puissant","colour":1,"case_fallback":false},
+          {"key":"302670.1","start":76,"end":84,"match":"recouvra","colour":2,"case_fallback":false}
+        ],
+        "segments": [
+          ["Il pensait que ",[]],
+          ["Dieu est puissant",["302665.1"]],
+          [", même pour ressusciter les morts; aussi le ",[]],
+          ["recouvra",["302670.1"]],
+          ["-t-il par une sorte de résurrection.",[]]
+        ]
+      }
+    ],
+    "panes": []
   }
 }

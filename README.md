@@ -74,6 +74,6 @@ The S21 translation is enabled by an optional file; see `Reader/json/optional/RE
 `Reader/json/` is a copy of the dataset's `json/` folder. Corrections belong in the
 [data repository](https://github.com/CrossReferences-org/bible-cross-references), not here.
 Cross-reference data from CrossReferences.org, public domain ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)).
-Bible texts: KJV, BSB and AOV, all public domain.
+Bible texts: KJV, BSB, AOV and LSG, all public domain.
 
 Fonts: Source Serif 4 and Inter, SIL Open Font License (see `Reader/wwwroot/fonts/`).
